@@ -1,0 +1,1 @@
+This project was created many years ago to ensure that Java and C++ code had the same idea about error codes. It was hosted on sourceforge but since they got into the habit of deleting projects with no notice I decided to create a copy here.
